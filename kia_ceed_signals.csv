@@ -1,0 +1,12 @@
+Signal,CAN_ID,Unit,StartBit,Length,Offset,Scale,Max,Min,Signed,ByteOrder
+Wheel_Speed_FL_kph,497,km/h,16,12,0,1,255,0,unsigned,intel
+Wheel_Speed_FR_kph,497,km/h,28,12,0,1,255,0,unsigned,intel
+Wheel_Speed_RL_kph,497,km/h,40,12,0,1,255,0,unsigned,intel
+Wheel_Speed_RR_kph,497,km/h,52,12,0,1,255,0,unsigned,intel
+Accelerator_Pedal_Position,809,%,48,8,0,0.39063,100,0,unsigned,intel
+Brake_Position,809,on/off,33,1,0,1,1,0,unsigned,intel
+Engine_Speed,790,rpm,16,16,0,0.25,10000,0,unsigned,intel
+Steering_Angle,688,deg,0,16,0,-0.1,900,-900,signed,intel
+Gear,1087,,56,3,0,1,7,0,unsigned,motorola
+Battery_Voltage,1349,V,32,8,0,0.1,0,0,unsigned,motorola
+Throttle_Position,809,%,16,8,-15.023474178,0.46948356808,0,0,unsigned,motorola

@@ -1,0 +1,35 @@
+VERSION "Kia Ceed 2007"
+
+NS_ :
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 497 Wheel_Speed: 8 Vector__XXX
+ SG_ Wheel_Speed_FL_kph : 16|12@1+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ Wheel_Speed_FR_kph : 28|12@1+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ Wheel_Speed_RL_kph : 40|12@1+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ Wheel_Speed_RR_kph : 52|12@1+ (1,0) [0|255] "km/h" Vector__XXX
+
+
+BO_ 790 Engine: 8 Vector__XXX
+ SG_ Engine_Speed : 16|16@1+ (0.25,0) [0|10000] "rpm" Vector__XXX
+
+
+BO_ 809 Controls: 8 Vector__XXX
+ SG_ Throttle_Position : 16|8@0+ (0.46948356808,-15.023474178) [0|100] "%" Vector__XXX
+ SG_ Brake_Position : 33|1@1+ (1,0) [0|1] "on/off" Vector__XXX
+ SG_ Accelerator_Pedal_Position : 48|8@1+ (0.39063,0) [0|100] "%" Vector__XXX
+
+
+BO_ 688 Steering: 8 Vector__XXX
+ SG_ Steering_Angle : 0|16@1- (-0.1,0) [-900|900] "deg" Vector__XXX
+
+
+BO_ 1087 Gear: 8 Vector__XXX
+ SG_ Gear : 56|3@0+ (1,0) [0|7] "" Vector__XXX
+
+
+BO_ 1349 Battery: 8 Vector__XXX
+ SG_ Battery_Voltage : 32|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
